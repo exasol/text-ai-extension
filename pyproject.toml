@@ -11,14 +11,14 @@ packages = [
 
 [project]
 name = "exasol-text-ai-extension"
-version = "1.0.0"
+version = "1.0.1"
 description = "Software components for text-based AI applications, such as information extraction."
 authors = [{ name = "Christoph Kuhnke", email = "christoph.kuhnke@exasol.com" }]
 maintainers = [
   { name = "Christoph Kuhnke", email = "christoph.kuhnke@exasol.com" },
   { name = "Michael Beck", email = "michael.beck@exasol.com" }
 ]
-requires-python = ">=3.11,<3.14"
+requires-python = ">=3.11.5,<3.14"
 readme = "README.md"
 license = "MIT"
 keywords = [
@@ -54,7 +54,7 @@ Issues = "https://github.com/exasol/text-ai-extension/issues"
 
 [dependency-groups]
 dev = [
-    "exasol-toolbox>=12.0.0,<13",
+    "exasol-toolbox>=14, <15",
     "exasol-udf-mock-python>=0.3.0,<1",
     "pytest-exasol-backend>=1.4.1,<2",
     "pytest-exasol-slc >=1.0.1,<2",

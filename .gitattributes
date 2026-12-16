@@ -1,0 +1,19 @@
+# Core Data and Locks
+poetry.lock               linguist-generated
+doc/changes/changelog.md  linguist-generated
+.github/actions/python-environment/ext/get_poetry.py linguist-generated
+
+# PTB GitHub Workflows (CI/CD & Publishing)
+.github/workflows/build-and-publish.yml     linguist-generated
+.github/workflows/cd.yml                    linguist-generated
+.github/workflows/check-release-tag.yml     linguist-generated
+.github/workflows/checks.yml                linguist-generated
+.github/workflows/ci.yml                    linguist-generated
+.github/workflows/dependency-update.yml     linguist-generated
+.github/workflows/fast-tests.yml            linguist-generated
+.github/workflows/gh-pages.yml              linguist-generated
+.github/workflows/matrix.yml                linguist-generated
+.github/workflows/merge-gate.yml            linguist-generated
+.github/workflows/periodic-validation.yml   linguist-generated
+.github/workflows/pr-merge.yml              linguist-generated
+.github/workflows/report.yml                linguist-generated
